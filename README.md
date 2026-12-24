@@ -9,6 +9,14 @@ Custom UI theme plugins for Antigravity with animated Home and Chat SVG wallpape
 | `coral-critters` | Coral Contrast, Coral Dusk, Coral Critters | Dark & Light |
 | `gemini-3-orbit` | Gemini Orbit | Dark & Light |
 
+## Previews
+
+### Coral Critters
+![Coral Critters preview](previews/coral-critters.png)
+
+### Gemini Orbit
+![Gemini Orbit preview](previews/gemini-3-orbit.jpg)
+
 ## Install
 
 1. Clone or download this repository.
