@@ -1,0 +1,35 @@
+{
+ "id": "coral-dusk",
+ "label": "Coral Dusk",
+ "mode": "dark",
+ "seeds": {
+  "background": "#1A1026",
+  "foreground": "#FFE8D6",
+  "primary": "#FF8A5B",
+  "primaryForeground": "#1A1026",
+  "codeForeground": "#FFC94D",
+  "card": "#2A1A3D",
+  "sidebar": "#140B1E",
+  "link": "#C9A7FF",
+  "success": "#7ED9A0",
+  "warning": "#FFC94D",
+  "error": "#FF7A8A"
+ },
+ "syntax": {
+  "comment": "#9A8AB0",
+  "keyword": "#FF8A5B",
+  "string": "#FFC94D",
+  "function": "#C9A7FF",
+  "number": "#FFC94D"
+ },
+ "wallpapers": {
+  "home": {
+   "src": "assets/home-dark.svg",
+   "rendering": "pixelated"
+  },
+  "chat": {
+   "src": "assets/chat-dark.svg",
+   "opacity": 0.8
+  }
+ }
+}

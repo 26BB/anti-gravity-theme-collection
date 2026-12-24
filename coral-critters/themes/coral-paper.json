@@ -1,0 +1,56 @@
+{
+ "id": "coral-paper",
+ "label": "Coral Critters",
+ "mode": "light",
+ "seeds": {
+  "background": "#FBF5EA",
+  "foreground": "#1D1B1A",
+  "primary": "#C2410C",
+  "primaryForeground": "#FFFFFF",
+  "codeForeground": "#1E4B8F",
+  "sidebar": "#F2E7D5",
+  "sidebarStrong": "#E8DAC2",
+  "card": "#FFFCF6",
+  "cardStrong": "#FFFFFF",
+  "homeGlow": "#FF7A4D24",
+  "border": "#3B28181A",
+  "borderStrong": "#3B281833",
+  "cardBorder": "#C2410C26",
+  "cardBorderStrong": "#C2410C47",
+  "link": "#1E4B8F",
+  "success": "#177043",
+  "warning": "#9A5B00",
+  "error": "#B3261E"
+ },
+ "syntax": {
+  "comment": "#6F675B",
+  "punctuation": "#574F45",
+  "property": "#1E4B8F",
+  "deleted": "#B3261E",
+  "inserted": "#177043",
+  "tag": "#C2410C",
+  "constant": "#9A5B00",
+  "number": "#B45309",
+  "string": "#177043",
+  "attrName": "#7C2D12",
+  "builtin": "#6D28D9",
+  "operator": "#574F45",
+  "variable": "#1D1B1A",
+  "attrValue": "#177043",
+  "keyword": "#C2410C",
+  "function": "#1E4B8F",
+  "className": "#9A5B00",
+  "regex": "#0F766E"
+ },
+ "wallpapers": {
+  "home": {
+   "src": "assets/home-light.svg",
+   "rendering": "pixelated",
+   "opacity": 0.92
+  },
+  "chat": {
+   "src": "assets/chat-light.svg",
+   "opacity": 0.42
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "coral-contrast",
+ "label": "Coral Contrast",
+ "mode": "dark",
+ "seeds": {
+  "background": "#000000",
+  "foreground": "#FFFFFF",
+  "primary": "#FF9A70",
+  "primaryForeground": "#000000",
+  "codeForeground": "#FFD866",
+  "card": "#0D0D12",
+  "sidebar": "#000000",
+  "link": "#8FB8FF",
+  "success": "#6FF0A0",
+  "warning": "#FFD866",
+  "error": "#FF8A8A"
+ },
+ "syntax": {
+  "comment": "#B0B0C0",
+  "keyword": "#FF9A70",
+  "string": "#FFD866",
+  "function": "#8FB8FF",
+  "number": "#FFD866"
+ },
+ "wallpapers": {
+  "home": {
+   "src": "assets/home-dark.svg",
+   "rendering": "pixelated"
+  },
+  "chat": {
+   "src": "assets/chat-dark.svg",
+   "opacity": 0.8
+  }
+ }
+}

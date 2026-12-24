@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <style>
+    .orbit-cw-0  { transform-origin: 800px 380px; animation: spinCW 22s linear infinite; }
+    .orbit-cw-1  { transform-origin: 800px 380px; animation: spinCW 30s linear infinite; }
+    .orbit-ccw-1 { transform-origin: 800px 380px; animation: spinCCW 38s linear infinite; }
+    .orbit-cw-2  { transform-origin: 800px 380px; animation: spinCW 48s linear infinite; }
+    .orbit-ccw-2 { transform-origin: 800px 380px; animation: spinCCW 60s linear infinite; }
+    .orbit-cw-3  { transform-origin: 800px 380px; animation: spinCW 74s linear infinite; }
+    .orbit-ccw-3 { transform-origin: 800px 380px; animation: spinCCW 88s linear infinite; }
+    .sparkle-pop { transform-origin: 604px 232px; animation: breathe 4.6s ease-in-out infinite; }
+    .glow-pulse  { animation: glowPulse 5.2s ease-in-out infinite; }
+    .dot-a       { animation: twinkle 3.1s ease-in-out infinite; }
+    .dot-b       { animation: twinkle 4.4s ease-in-out infinite 1.1s; }
+    .dot-c       { animation: twinkle 5.2s ease-in-out infinite 2.3s; }
+    .dust-a      { animation: dustDrift 18s ease-in-out infinite; }
+    .dust-b      { animation: dustDrift 24s ease-in-out infinite reverse; }
+    .shimmer-bar { animation: shimmerSweep 6.5s ease-in-out infinite; }
+    .comet-loop  { transform-origin: 800px 380px; animation: cometRun 14s cubic-bezier(0.35, 0, 0.25, 1) infinite; }
+    .moon-fast   { transform-origin: 962px 740px; animation: spinCW 5.5s linear infinite; }
+    .moon-mid    { transform-origin: 1128px 52px; animation: spinCCW 7.2s linear infinite; }
+    .moon-sat    { transform-origin: 0px 0px; animation: spinCW 8.8s linear infinite; }
+    .halo-spin   { transform-origin: 604px 232px; animation: spinCW 11s linear infinite; }
+    .belt-cw     { transform-origin: 800px 380px; animation: spinCW 96s linear infinite; }
+    .belt-ccw    { transform-origin: 800px 380px; animation: spinCCW 118s linear infinite; }
+    .sonar-a     { transform-origin: 604px 232px; animation: sonarPulse 7.5s ease-out infinite; }
+    .sonar-b     { transform-origin: 604px 232px; animation: sonarPulse 7.5s ease-out infinite 3.75s; }
+    .constel-a   { animation: constelFade 9s ease-in-out infinite; }
+    .constel-b   { animation: constelFade 11s ease-in-out infinite 3s; }
+    .aurora-a    { animation: auroraDriftA 22s ease-in-out infinite; }
+    .aurora-b    { animation: auroraDriftB 26s ease-in-out infinite; }
+    .hue-shift   { animation: hueCycle 14s linear infinite; }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to   { transform: rotate(0deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.96; }
+      50%      { transform: scale(1.07) rotate(6deg); opacity: 1; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.45; }
+      50%      { opacity: 0.85; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.95; }
+      50%      { opacity: 0.2; }
+    }
+    @keyframes dustDrift {
+      0%, 100% { transform: translate(0px, 0px); }
+      50%      { transform: translate(12px, -8px); }
+    }
+    @keyframes shimmerSweep {
+      0%, 18%  { transform: translateX(-280px) skewX(-22deg); opacity: 0; }
+      28%      { opacity: 0.85; }
+      52%      { transform: translateX(480px) skewX(-22deg); opacity: 0; }
+      100%     { transform: translateX(480px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes cometRun {
+      0%, 62%  { transform: rotate(-42deg); opacity: 0; }
+      68%      { opacity: 1; }
+      88%      { opacity: 0.95; }
+      100%     { transform: rotate(318deg); opacity: 0; }
+    }
+    @keyframes sonarPulse {
+      0%   { transform: scale(1); opacity: 0.42; }
+      75%  { opacity: 0.08; }
+      100% { transform: scale(5.8); opacity: 0; }
+    }
+    @keyframes constelFade {
+      0%, 100% { opacity: 0.05; }
+      50%      { opacity: 0.28; }
+    }
+    @keyframes auroraDriftA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.22; }
+      50%      { transform: translate(42px, 18px) scale(1.12); opacity: 0.34; }
+    }
+    @keyframes auroraDriftB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.20; }
+      50%      { transform: translate(-38px, 24px) scale(1.1); opacity: 0.32; }
+    }
+    @keyframes hueCycle {
+      0%   { filter: hue-rotate(0deg); }
+      50%  { filter: hue-rotate(28deg); }
+      100% { filter: hue-rotate(0deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-cw-0, .orbit-cw-1, .orbit-ccw-1, .orbit-cw-2,
+      .orbit-ccw-2, .orbit-cw-3, .orbit-ccw-3,
+      .sparkle-pop, .glow-pulse, .dot-a, .dot-b, .dot-c,
+      .dust-a, .dust-b, .shimmer-bar, .comet-loop,
+      .moon-fast, .moon-mid, .moon-sat, .halo-spin,
+      .belt-cw, .belt-ccw, .sonar-a, .sonar-b,
+      .constel-a, .constel-b, .aurora-a, .aurora-b, .hue-shift {
+        animation: none;
+      }
+      .shimmer-bar, .comet-loop, .sonar-a, .sonar-b { opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <radialGradient id="spaceBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0e121b"/>
+      <stop offset="46%" stop-color="#07080c"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+
+    <radialGradient id="sparkAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4285f4" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#fbbc04" stop-opacity="0.14"/>
+      <stop offset="70%" stop-color="#ea4335" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="geminiStarGrad" x1="12%" y1="12%" x2="88%" y2="88%">
+      <stop offset="0%" stop-color="#ea4335"/>
+      <stop offset="32%" stop-color="#fbbc04"/>
+      <stop offset="60%" stop-color="#34a853"/>
+      <stop offset="100%" stop-color="#4285f4"/>
+    </linearGradient>
+
+    <!-- Planet Gradients (8 distinct worlds!) -->
+    <radialGradient id="orbRed" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#ff7a66"/>
+      <stop offset="55%" stop-color="#b83226"/>
+      <stop offset="100%" stop-color="#4d110d" stop-opacity="0.72"/>
+    </radialGradient>
+    <radialGradient id="orbGold" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#ffe57f"/>
+      <stop offset="58%" stop-color="#a88b19"/>
+      <stop offset="100%" stop-color="#423606" stop-opacity="0.72"/>
+    </radialGradient>
+    <radialGradient id="orbBlue" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#6ca6ff"/>
+      <stop offset="58%" stop-color="#193d7a"/>
+      <stop offset="100%" stop-color="#081633" stop-opacity="0.78"/>
+    </radialGradient>
+    <radialGradient id="orbGreen" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#6be09a"/>
+      <stop offset="58%" stop-color="#1d663c"/>
+      <stop offset="100%" stop-color="#092916" stop-opacity="0.74"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#d2a8ff"/>
+      <stop offset="58%" stop-color="#6d3fb3"/>
+      <stop offset="100%" stop-color="#22103d" stop-opacity="0.76"/>
+    </radialGradient>
+    <radialGradient id="orbCyan" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#a6f4ff"/>
+      <stop offset="58%" stop-color="#248ea6"/>
+      <stop offset="100%" stop-color="#092f38" stop-opacity="0.74"/>
+    </radialGradient>
+    <radialGradient id="orbCoral" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#ffb4a2"/>
+      <stop offset="58%" stop-color="#c95d4c"/>
+      <stop offset="100%" stop-color="#4a1912" stop-opacity="0.74"/>
+    </radialGradient>
+    <radialGradient id="orbSaturn" cx="36%" cy="32%" r="66%">
+      <stop offset="0%" stop-color="#f7dfb8"/>
+      <stop offset="58%" stop-color="#b58d59"/>
+      <stop offset="100%" stop-color="#47331a" stop-opacity="0.78"/>
+    </radialGradient>
+
+    <!-- Orbital Arc Gradients -->
+    <linearGradient id="arcRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea4335" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#ff6659" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ea4335" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arcBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285f4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6ea3ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#4285f4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arcGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbc04" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffd54f" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#fbbc04" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arcWhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e8eaed" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#e8f0fe" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#8ab4f8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cometTail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8ab4f8" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#e8f0fe" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+
+    <clipPath id="geminiTextClip">
+      <text x="680" y="260"
+            font-family="Google Sans, Product Sans, Inter, Segoe UI, system-ui, -apple-system, sans-serif"
+            font-size="82"
+            font-weight="600"
+            letter-spacing="10">GEMINI</text>
+    </clipPath>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="orbBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="1.3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050507" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="auroraBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4285f4" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#a142f4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#24c1e0" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#4285f4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="auroraBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Space Backdrop -->
+  <rect width="1600" height="900" fill="url(#spaceBg)"/>
+
+  <!-- 7. Breathing Gemini Aurora Wash (top corners) -->
+  <g filter="url(#auroraBlur)">
+    <ellipse cx="260" cy="120" rx="340" ry="180" fill="url(#auroraBlue)" class="aurora-a"/>
+    <ellipse cx="1360" cy="140" rx="320" ry="170" fill="url(#auroraTeal)" class="aurora-b"/>
+  </g>
+
+  <!-- 6. Faint Corner Constellation Lines -->
+  <g stroke="#8ab4f8" stroke-width="0.9" fill="none" class="constel-a">
+    <polyline points="112,96 248,184 390,64 512,142"/>
+    <line x1="248" y1="184" x2="182" y2="296"/>
+  </g>
+  <g stroke="#c58af9" stroke-width="0.9" fill="none" class="constel-b">
+    <polyline points="1096,118 1264,86 1442,162 1398,292"/>
+    <line x1="1264" y1="86" x2="1218" y2="312"/>
+  </g>
+
+  <!-- Micro-Stardust Field (Depth Parallax Layers) -->
+  <g class="dust-a" fill="#e8eaed">
+    <circle cx="112" cy="96" r="1.1" opacity="0.45" class="dot-a"/>
+    <circle cx="248" cy="184" r="0.9" opacity="0.35"/>
+    <circle cx="390" cy="64" r="1.2" opacity="0.5" class="dot-b"/>
+    <circle cx="512" cy="142" r="0.8" opacity="0.3"/>
+    <circle cx="1096" cy="118" r="1.1" opacity="0.45" class="dot-c"/>
+    <circle cx="1264" cy="86" r="0.9" opacity="0.35"/>
+    <circle cx="1442" cy="162" r="1.2" opacity="0.5" class="dot-a"/>
+    <circle cx="138" cy="492" r="1.0" opacity="0.4" class="dot-b"/>
+    <circle cx="1488" cy="468" r="1.1" opacity="0.42" class="dot-c"/>
+    <circle cx="284" cy="612" r="0.9" opacity="0.32"/>
+    <circle cx="1328" cy="604" r="1.0" opacity="0.35"/>
+  </g>
+  <g class="dust-b" fill="#8ab4f8">
+    <circle cx="182" cy="296" r="1.0" opacity="0.36" class="dot-c"/>
+    <circle cx="326" cy="364" r="0.8" opacity="0.3"/>
+    <circle cx="1218" cy="312" r="1.1" opacity="0.4" class="dot-a"/>
+    <circle cx="1398" cy="292" r="0.9" opacity="0.34"/>
+    <circle cx="446" cy="548" r="1.0" opacity="0.32" class="dot-b"/>
+    <circle cx="1152" cy="536" r="0.9" opacity="0.32"/>
+    <circle cx="72" cy="640" r="1.0" opacity="0.3"/>
+    <circle cx="1526" cy="628" r="1.0" opacity="0.35"/>
+  </g>
+
+  <!-- Concentric Base Hairline Rings -->
+  <g fill="none" stroke="#e8eaed" stroke-width="1">
+    <circle cx="800" cy="380" r="195" opacity="0.065"/>
+    <circle cx="800" cy="380" r="260" opacity="0.08"/>
+    <circle cx="800" cy="380" r="325" opacity="0.09"/>
+    <circle cx="800" cy="380" r="395" opacity="0.08"/>
+    <circle cx="800" cy="380" r="465" opacity="0.075"/>
+    <circle cx="800" cy="380" r="545" opacity="0.065"/>
+    <circle cx="800" cy="380" r="630" opacity="0.05"/>
+    <circle cx="800" cy="380" r="720" opacity="0.04"/>
+  </g>
+
+  <!-- 3. 3D Tilted Elliptical Orbits -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="800" cy="380" rx="590" ry="185" transform="rotate(-21 800 380)" stroke="#8ab4f8" stroke-width="1" opacity="0.14"/>
+    <ellipse cx="800" cy="380" rx="590" ry="185" transform="rotate(-21 800 380)" stroke="#c58af9" stroke-width="1.6" stroke-dasharray="180 2400" opacity="0.34"/>
+    <ellipse cx="800" cy="380" rx="520" ry="150" transform="rotate(18 800 380)" stroke="#e8eaed" stroke-width="1" opacity="0.11"/>
+  </g>
+
+  <!-- 5. Micro-Asteroid / Stardust Ring Belt (between gold & blue orbits) -->
+  <g fill="none" stroke-linecap="round">
+    <circle cx="800" cy="380" r="356" stroke="#c4c7c5" stroke-width="1.5" stroke-dasharray="1 18 2 24 1 14 1.5 22" opacity="0.34" class="belt-cw"/>
+    <circle cx="800" cy="380" r="364" stroke="#8ab4f8" stroke-width="1.2" stroke-dasharray="1 28 1.5 19 1 32" opacity="0.26" class="belt-ccw"/>
+  </g>
+
+  <!-- Ring Group 0 (Innermost r=195, fast CW - Cyan Ice Moon) -->
+  <g class="orbit-cw-0">
+    <circle cx="800" cy="380" r="195" fill="none" stroke="#8ab4f8" stroke-width="1.3" stroke-dasharray="70 1160" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="995" cy="380" r="7.5" fill="url(#orbCyan)" filter="url(#orbBlur)"/>
+    <circle cx="662" cy="242" r="2" fill="#e8f0fe" class="dot-a"/>
+  </g>
+
+  <!-- Ring Group 1 (r=260, CW - Coral Dwarf Planet & White Arc) -->
+  <g class="orbit-cw-1">
+    <circle cx="800" cy="380" r="260" fill="none" stroke="url(#arcWhite)" stroke-width="2" stroke-dasharray="180 1460" stroke-linecap="round" filter="url(#softGlow)"/>
+    <circle cx="800" cy="380" r="260" fill="none" stroke="#8ab4f8" stroke-width="1.5" stroke-dasharray="65 1575" stroke-dashoffset="-620" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="574" cy="252" r="10.5" fill="url(#orbCoral)" filter="url(#orbBlur)"/>
+    <circle cx="1060" cy="380" r="3" fill="#ffffff" class="dot-a" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Ring Group 2 (r=325, CCW - Gold Orb & Gold/White Arcs) -->
+  <g class="orbit-ccw-1">
+    <circle cx="800" cy="380" r="325" fill="none" stroke="url(#arcGold)" stroke-width="2.4" stroke-dasharray="280 1760" stroke-dashoffset="-140" stroke-linecap="round" filter="url(#softGlow)"/>
+    <circle cx="800" cy="380" r="325" fill="none" stroke="#e8eaed" stroke-width="1.4" stroke-dasharray="120 1920" stroke-dashoffset="-1120" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="480" cy="436" r="17" fill="url(#orbGold)" filter="url(#orbBlur)"/>
+    <circle cx="800" cy="55" r="2.6" fill="#fdd663" class="dot-c"/>
+  </g>
+
+  <!-- Ring Group 3 (r=395, CW - Sapphire Blue Orb & Lavender Moon) -->
+  <g class="orbit-cw-2">
+    <circle cx="800" cy="380" r="395" fill="none" stroke="url(#arcBlue)" stroke-width="2.6" stroke-dasharray="240 2240" stroke-dashoffset="-960" stroke-linecap="round" filter="url(#softGlow)"/>
+    <circle cx="800" cy="380" r="395" fill="none" stroke="url(#arcWhite)" stroke-width="2" stroke-dasharray="210 2270" stroke-dashoffset="-1900" stroke-linecap="round"/>
+    <circle cx="962" cy="740" r="20" fill="url(#orbBlue)" filter="url(#orbBlur)"/>
+    <g class="moon-fast">
+      <circle cx="962" cy="740" r="31" fill="none" stroke="#8ab4f8" stroke-width="0.6" opacity="0.22"/>
+      <circle cx="993" cy="740" r="3.2" fill="#e8f0fe" filter="url(#softGlow)"/>
+    </g>
+    <circle cx="452" cy="192" r="12.5" fill="url(#orbViolet)" filter="url(#orbBlur)"/>
+    <circle cx="405" cy="380" r="2.8" fill="#ffffff" class="dot-a" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Ring Group 4 (r=465, CCW - Red Orb & Green Streak) -->
+  <g class="orbit-ccw-2">
+    <circle cx="800" cy="380" r="465" fill="none" stroke="url(#arcRed)" stroke-width="2.8" stroke-dasharray="290 2630" stroke-dashoffset="-240" stroke-linecap="round" filter="url(#softGlow)"/>
+    <circle cx="800" cy="380" r="465" fill="none" stroke="#34a853" stroke-width="1.6" stroke-dasharray="95 2825" stroke-dashoffset="-1600" stroke-linecap="round" opacity="0.65"/>
+    <circle cx="1128" cy="52" r="22" fill="url(#orbRed)" filter="url(#orbBlur)"/>
+    <g class="moon-mid">
+      <circle cx="1128" cy="52" r="34" fill="none" stroke="#f28b82" stroke-width="0.6" opacity="0.22"/>
+      <circle cx="1162" cy="52" r="3" fill="#ffd9d4"/>
+    </g>
+    <circle cx="348" cy="492" r="11" fill="url(#orbGreen)" filter="url(#orbBlur)"/>
+    <circle cx="1265" cy="380" r="2.6" fill="#ffffff" class="dot-c"/>
+  </g>
+
+  <!-- Ring Group 5 (r=545, CW - Ringed Saturn-Style Planet & Multi-Color Trails) -->
+  <g class="orbit-cw-3">
+    <circle cx="800" cy="380" r="545" fill="none" stroke="url(#arcBlue)" stroke-width="2.2" stroke-dasharray="240 3180" stroke-dashoffset="-120" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="800" cy="380" r="545" fill="none" stroke="url(#arcRed)" stroke-width="2.4" stroke-dasharray="190 3230" stroke-dashoffset="-1820" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="800" cy="380" r="545" fill="none" stroke="url(#arcGold)" stroke-width="1.8" stroke-dasharray="160 3260" stroke-dashoffset="-2680" stroke-linecap="round" opacity="0.8"/>
+    <g transform="translate(1312, 200) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="28" ry="7" fill="none" stroke="#f7dfb8" stroke-width="2.2" opacity="0.65"/>
+      <circle cx="0" cy="0" r="13" fill="url(#orbSaturn)" filter="url(#orbBlur)"/>
+      <path d="M-28 0 A28 7 0 0 0 28 0" fill="none" stroke="#f7dfb8" stroke-width="2.2" opacity="0.8"/>
+      <g class="moon-sat">
+        <circle cx="36" cy="0" r="2.8" fill="#ffe57f" filter="url(#softGlow)"/>
+      </g>
+    </g>
+    <circle cx="322" cy="642" r="3" fill="#ffffff" class="dot-a" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Ring Group 6 (r=630, CCW - Outer Subtle Rim & Emerald Orb) -->
+  <g class="orbit-ccw-3">
+    <circle cx="800" cy="380" r="630" fill="none" stroke="url(#arcWhite)" stroke-width="1.8" stroke-dasharray="260 3700" stroke-dashoffset="-740" stroke-linecap="round" opacity="0.6"/>
+    <circle cx="800" cy="380" r="630" fill="none" stroke="#4285f4" stroke-width="1.5" stroke-dasharray="130 3830" stroke-dashoffset="-2900" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="196" cy="202" r="9.5" fill="url(#orbGreen)" opacity="0.85" filter="url(#orbBlur)"/>
+    <circle cx="1396" cy="590" r="2.8" fill="#8ab4f8" class="dot-c"/>
+  </g>
+
+  <!-- Shooting Star / Comet Arc along r=630 -->
+  <g class="comet-loop">
+    <circle cx="800" cy="380" r="630" fill="none" stroke="url(#cometTail)" stroke-width="2.4" stroke-dasharray="145 3815" stroke-linecap="round" filter="url(#softGlow)"/>
+    <circle cx="1430" cy="380" r="3.6" fill="#ffffff" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- 2. Orbital Gravity / Sonar Pulse Rings expanding from Sparkle -->
+  <g fill="none" stroke="#8ab4f8" stroke-width="1.2">
+    <circle cx="604" cy="232" r="32" class="sonar-a"/>
+    <circle cx="604" cy="232" r="32" stroke="#c58af9" class="sonar-b"/>
+  </g>
+
+  <!-- Centerpiece Aura behind Gemini Sparkle (positioned cleanly above welcome pill) -->
+  <circle cx="604" cy="232" r="145" fill="url(#sparkAura)" class="glow-pulse"/>
+
+  <!-- GEMINI Lockup (4-Color Sparkle + Halo + Shimmering Wordmark, NO numbers) -->
+  <g>
+    <g class="halo-spin">
+      <circle cx="604" cy="232" r="58" fill="none" stroke="#8ab4f8" stroke-width="1" stroke-dasharray="14 16 4 22" opacity="0.55"/>
+      <circle cx="662" cy="232" r="2.8" fill="#ffffff" filter="url(#softGlow)"/>
+    </g>
+
+    <g class="sparkle-pop hue-shift" filter="url(#softGlow)">
+      <path d="M604 182 C604 210 626 232 654 232 C626 232 604 254 604 282 C604 254 582 232 554 232 C582 232 604 210 604 182 Z" fill="url(#geminiStarGrad)"/>
+    </g>
+
+    <text x="680" y="260"
+          font-family="Google Sans, Product Sans, Inter, Segoe UI, system-ui, -apple-system, sans-serif"
+          font-size="82"
+          font-weight="600"
+          letter-spacing="10"
+          fill="#f1f3f4">GEMINI</text>
+
+    <g clip-path="url(#geminiTextClip)">
+      <rect x="640" y="170" width="120" height="115" fill="url(#shimmerGrad)" class="shimmer-bar"/>
+    </g>
+  </g>
+
+  <!-- Bottom blend into pure #050507 -->
+  <rect x="0" y="640" width="1600" height="260" fill="url(#fadeBottom)"/>
+</svg>

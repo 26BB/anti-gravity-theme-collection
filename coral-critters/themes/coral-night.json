@@ -1,0 +1,36 @@
+{
+ "id": "coral-night",
+ "label": "Coral Critters",
+ "mode": "dark",
+ "seeds": {
+  "background": "#12141C",
+  "foreground": "#FBEBD0",
+  "primary": "#FF7A4D",
+  "primaryForeground": "#1B1B1F",
+  "codeForeground": "#FFC94D",
+  "card": "#1E2B4F",
+  "sidebar": "#0E1017",
+  "link": "#7FA6F0",
+  "success": "#7ED9A0",
+  "warning": "#FFC94D",
+  "error": "#FF6B6B"
+ },
+ "syntax": {
+  "comment": "#8A93A8",
+  "keyword": "#FF7A4D",
+  "string": "#FFC94D",
+  "function": "#7FA6F0",
+  "number": "#FFC94D",
+  "className": "#FBEBD0"
+ },
+ "wallpapers": {
+  "home": {
+   "src": "assets/home-dark.svg",
+   "rendering": "pixelated"
+  },
+  "chat": {
+   "src": "assets/chat-dark.svg",
+   "opacity": 0.8
+  }
+ }
+}
